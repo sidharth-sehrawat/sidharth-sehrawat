@@ -8,7 +8,7 @@
 <p align="left">
 
 <!-- Cloud -->
-<img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" height="50" alt="AWS"/>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Amazon_Web_Services_Logo.svg" height="50" alt="AWS"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/azure/azure-original.svg" height="50"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/googlecloud/googlecloud-original.svg" height="50"/>
 
