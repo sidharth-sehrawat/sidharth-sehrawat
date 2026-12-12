@@ -8,7 +8,7 @@
 <p align="left">
 
 <!-- Cloud -->
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="50"/>
+<img src="https://cdn.simpleicons.org/amazonaws/FF9900" height="50" width="50" alt="AWS"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/azure/azure-original.svg" height="50"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/googlecloud/googlecloud-original.svg" height="50"/>
 
