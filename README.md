@@ -7,46 +7,46 @@
 
 <p align="left">
 
-  <!-- Cloud -->
-  <img src="https://cdn.simpleicons.org/amazonaws/FF9900" height="50" width="50" alt="AWS"/>
-  <img src="https://cdn.simpleicons.org/microsoftazure/0078D4" height="50" width="50" alt="Azure"/>
-  <img src="https://cdn.simpleicons.org/googlecloud/4285F4" height="50" width="50" alt="GCP"/>
+<!-- Cloud -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/azure/azure-original.svg" height="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/googlecloud/googlecloud-original.svg" height="50"/>
 
-  <!-- Containers & IaC -->
-  <img src="https://cdn.simpleicons.org/docker/2496ED" height="50" width="50" alt="Docker"/>
-  <img src="https://cdn.simpleicons.org/kubernetes/326CE5" height="50" width="50" alt="Kubernetes"/>
-  <img src="https://cdn.simpleicons.org/terraform/844FBA" height="50" width="50" alt="Terraform"/>
-  <img src="https://cdn.simpleicons.org/ansible/EE0000" height="50" width="50" alt="Ansible"/>
+<!-- Containers & IaC -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/docker/docker-original.svg" height="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/kubernetes/kubernetes-original.svg" height="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/terraform/terraform-original.svg" height="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/ansible/ansible-original.svg" height="50"/>
 
-  <!-- Version Control -->
-  <img src="https://cdn.simpleicons.org/git/F05032" height="50" width="50" alt="Git"/>
-  <img src="https://cdn.simpleicons.org/github/FFFFFF" height="50" width="50" alt="GitHub"/>
-  <img src="https://cdn.simpleicons.org/gitlab/FC6D26" height="50" width="50" alt="GitLab"/>
-  <img src="https://cdn.simpleicons.org/bitbucket/0052CC" height="50" width="50" alt="Bitbucket"/>
+<!-- Git & Version Control -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/git/git-original.svg" height="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/github/github-original.svg" height="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/gitlab/gitlab-original.svg" height="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/bitbucket/bitbucket-original.svg" height="50"/>
 
-  <!-- CI/CD & GitOps -->
-  <img src="https://cdn.simpleicons.org/jenkins/D24939" height="50" width="50" alt="Jenkins"/>
-  <img src="https://cdn.simpleicons.org/tekton/FD495C" height="50" width="50" alt="Tekton"/>
-  <img src="https://cdn.simpleicons.org/argo/EF7B4D" height="50" width="50" alt="Argo CD"/>
+<!-- CI/CD & GitOps -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/jenkins/jenkins-original.svg" height="50"/>
+<img src="https://cdn.simpleicons.org/tekton/FD495C" height="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/argocd/argocd-original.svg" height="50"/>
 
-  <!-- OS & Scripting -->
-  <img src="https://cdn.simpleicons.org/gnubash/FFFFFF" height="50" width="50" alt="Bash"/>
-  <img src="https://cdn.simpleicons.org/linux/FCC624" height="50" width="50" alt="Linux"/>
-  <img src="https://cdn.simpleicons.org/python/3776AB" height="50" width="50" alt="Python"/>
+<!-- OS & Programming -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/bash/bash-original.svg" height="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/linux/linux-original.svg" height="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/python/python-original.svg" height="50"/>
 
-  <!-- Monitoring & Observability -->
-  <img src="https://cdn.simpleicons.org/prometheus/E6522C" height="50" width="50" alt="Prometheus"/>
-  <img src="https://cdn.simpleicons.org/grafana/F46800" height="50" width="50" alt="Grafana"/>
-  <img src="https://cdn.simpleicons.org/datadog/632CA6" height="50" width="50" alt="Datadog"/>
-  <img src="https://cdn.simpleicons.org/splunk/FFFFFF" height="50" width="50" alt="Splunk"/>
+<!-- Monitoring -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/prometheus/prometheus-original.svg" height="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/grafana/grafana-original.svg" height="50"/>
+<img src="https://cdn.simpleicons.org/datadog/632CA6" height="50"/>
+<img src="https://cdn.simpleicons.org/splunk/65A637" height="50"/>
 
-  <!-- Messaging & Databases -->
-  <img src="https://cdn.simpleicons.org/apachekafka/FFFFFF" height="50" width="50" alt="Kafka"/>
-  <img src="https://cdn.simpleicons.org/apache/D22128" height="50" width="50" alt="Apache"/>
-  <img src="https://cdn.simpleicons.org/mysql/4479A1" height="50" width="50" alt="MySQL"/>
-  <img src="https://cdn.simpleicons.org/redis/FF4438" height="50" width="50" alt="Redis"/>
+<!-- Messaging & Databases -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/apachekafka/apachekafka-original.svg" height="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/apache/apache-original.svg" height="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/mysql/mysql-original.svg" height="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/redis/redis-original.svg" height="50"/>
 
-  <!-- API Testing -->
-  <img src="https://cdn.simpleicons.org/postman/FF6C37" height="50" width="50" alt="Postman"/>
+<!-- API Testing -->
+<img src="https://cdn.simpleicons.org/postman/FF6C37" height="50"/>
 
-</p>>
+</p>
